@@ -1,6 +1,6 @@
 {
   "name": "grydlock-oracle-adapter",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Read-client that fetches a 0-100 risk score for a Stellar address or asset from an on-chain risk oracle.",
   "license": "MIT",
   "private": true,

@@ -1,3 +1,10 @@
+## [1.0.1](https://github.com/Markodiba6399/grydlock-oracle-adapter/compare/v1.0.0...v1.0.1) (2026-08-25)
+
+
+### Bug Fixes
+
+* **ci:** stop semantic-release from commenting on upstream PR/issue numbers ([4ded8e2](https://github.com/Markodiba6399/grydlock-oracle-adapter/commit/4ded8e2c66465ddc5d922de456a88e18715b4e52))
+
 # 1.0.0 (2026-08-25)
 
 
